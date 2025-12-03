@@ -1,0 +1,48 @@
+/* Main container */
+.bootstrap-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 2rem;
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  max-width: 900px;
+  margin: 2rem auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Header */
+.bootstrap-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.bootstrap-header h1 {
+  font-size: 2.5rem;
+  color: #0d6efd;
+}
+
+.bootstrap-header p {
+  font-size: 1.1rem;
+  color: #6c757d;
+}
+
+/* Content */
+.bootstrap-content h2 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: #343a40;
+}
+
+/* Card styling override */
+.card {
+  margin: 1rem 0;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+.bootstrap-footer {
+  text-align: center;
+  margin-top: 3rem;
+  color: #6c757d;
+  font-size: 0.9rem;
+}
